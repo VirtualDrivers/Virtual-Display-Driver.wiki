@@ -51,13 +51,13 @@ Specifies the GPU by its friendly name.
 </gpu>
 ```
 - **`friendlyname`**: Set the GPU name (default is `"default"`).
-### 1. Open Device Manager
+## 1. Open Device Manager
 - **Windows 10/11**:
   1. Press the **Windows key** on your keyboard or click on the **Start menu**.
   2. Type `Device Manager` in the search bar and press **Enter**. Alternatively, right-click on the **Start** button and select **Device Manager** from the context menu.
 
 
-### 2. Locate the Device
+## 2. Locate the Device
 - In the Device Manager window, you'll see a list of categories such as **Display adapters**, **Sound, video and game controllers**, **Network adapters**, etc.
 - Expand **Display adapters**
 - Now look for the GPU you want the driver to use.
@@ -68,20 +68,20 @@ Specifies the GPU by its friendly name.
 
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/user-attachments/assets/e3fbba1d-845a-4971-b64b-e05a32838087)
 
-### 4. Navigate to the Details Tab
+## 4. Navigate to the Details Tab
 - In the Properties window, navigate to the **Details** tab.
 
-### 5. Select the Friendly Name
+## 5. Select the Friendly Name
 - In the **Property** dropdown menu, select **Device Description** or **Friendly Name** (depending on your version of Windows).  
 - The **Friendly Name** will now be displayed in the **Value** field.
 
 &nbsp;&nbsp;&nbsp;&nbsp;![image](https://github.com/user-attachments/assets/ae030831-6b41-4dac-9083-3055c0f879f4)
 
 
-### 6. Optional: Copy the Friendly Name
+## 6. Optional: Copy the Friendly Name
 - Right-click on the **Value** field and select **Copy**.
 
-### 7. Close Device Manager
+## 7. Close Device Manager
 - Once you have noted the Friendly Name, you can close the **Device Manager** and place the friendly name into the gpu configuration.
 
 e.g., of xml configuration:
