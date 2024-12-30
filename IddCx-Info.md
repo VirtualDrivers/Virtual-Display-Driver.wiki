@@ -59,4 +59,5 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 
 ### Notes
 - Newer versions may deprecate certain features or introduce compatibility changes.
-
+- Pulled from https://learn.microsoft.com/en-us/windows-hardware/drivers/display/iddcx-versions.
+- special thanks to [lorihollasch](https://github.com/lorihollasch), [mhopkins-msft](https://github.com/mhopkins-msft), [pjames78](https://github.com/pjames78)
