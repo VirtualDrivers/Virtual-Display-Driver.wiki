@@ -5,11 +5,11 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 ### IddCx Version Info for Windows Releases
 | Build Number | Release Code Name | Release Name         | IddCx Version | IddCxGetVersion Returned |
 |--------------|-------------------|-----------------------|---------------|--------------------------|
-| TBD        | Hudson Valley               | Windows 12       | TBD          | TBD                   |
-| 26100        | Sun Valley 4               | Windows 11 24H2       | 1.10 (HDR)          | 0x1A80                   |
-| 22631        | Sun Valley 3               | Windows 11 23H2       | 1.10 (HDR)          | 0x1A00                   |
-| 22621        | Sun Valley 2               | Windows 11 22H2       | 1.9           | 0x1900                   |
-| 22000        | Sun Valley 1               | Windows 11 21H2       | 1.8           | 0x1800                   |
+| TBD        | HV (Hudson Valley)               | Windows 12       | TBD          | TBD                   |
+| 26100        | SV4 (Sun Valley 4)               | Windows 11 24H2       | 1.10 (HDR)          | 0x1A80                   |
+| 22631        | SV3 (Sun Valley 3)               | Windows 11 23H2       | 1.10 (HDR)          | 0x1A00                   |
+| 22621        | SV2 (Sun Valley 2)               | Windows 11 22H2       | 1.9           | 0x1900                   |
+| 22000        | SV1 (Sun Valley 1)               | Windows 11 21H2       | 1.8           | 0x1800                   |
 | 20348        | 21H1 (Iron)         | Windows Server 2022           | 1.7           | 0x1700                   |
 | 19045        | 22H2 (Nickel)              | Windows 10 22H2            | 1.5           | 0x1500                   |
 | 19044        | 21H2 (Cobalt)              | Windows 10 Nov 2021 Update            | 1.5           | 0x1500                   |
@@ -20,12 +20,12 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 | 18363        | 19H2 (Vanadium)              | Windows 10 Nov 2019 Update            | 1.4           | 0x1400                   |
 | 18363        | 19H2 (Vanadium)              | Windows Server 1909           | 1.4           | 0x1400                   |
 | 18362        | 19H1 (Titanium)              | Windows 10 May 2019 Update            | 1.4           | 0x1400                   |
-| 17763        | Redstone 5               | Windows 10 October 2018 Update        | 1.3           | 0x1380                   |
-| 17763        | Redstone 5               | Windows Server 2019           | 1.3           | 0x1380                   |
-| 17134        | Redstone 4               | Windows 10 April 2018 Update          | 1.3           | 0x1300                   |
-| 16299        | Redstone 3               | Windows 10 Fall Creators Update       | 1.2           | 0x1200                   |
-| 15063        | Redstone 2               | Windows 10 Creators Update            | 1.0           | N/A                      |
-| 14393        | Redstone 1               | Windows 10 Anniversary Update         | 1.0           | N/A                      |
+| 17763        | RS5 (Redstone 5)               | Windows 10 October 2018 Update        | 1.3           | 0x1380                   |
+| 17763        | RS5 (Redstone 5)               | Windows Server 2019           | 1.3           | 0x1380                   |
+| 17134        | RS4 (Redstone 4)               | Windows 10 April 2018 Update          | 1.3           | 0x1300                   |
+| 16299        | RS3 (Redstone 3)               | Windows 10 Fall Creators Update       | 1.2           | 0x1200                   |
+| 15063        | RS2 (Redstone 2)               | Windows 10 Creators Update            | 1.0           | N/A                      |
+| 14393        | RS1 (Redstone 1)               | Windows 10 Anniversary Update         | 1.0           | N/A                      |
 
 ---
 
