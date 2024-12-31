@@ -9,16 +9,16 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 | 22631        | Sun Valley 3               | Windows 11 23H2       | 1.10 (HDR)          | 0x1A00                   |
 | 22621        | Sun Valley 2               | Windows 11 22H2       | 1.9           | 0x1900                   |
 | 22000        | Sun Valley 1               | Windows 11 21H2       | 1.8           | 0x1800                   |
-| 20348        | 21H1/Iron         | Windows Server 2022           | 1.7           | 0x1700                   |
-| 19045        | 22H2              | Windows 10 22H2            | 1.5           | 0x1500                   |
-| 19044        | 21H2              | Windows 10 Nov 2021 Update            | 1.5           | 0x1500                   |
-| 19043        | 21H1              | Windows 10 May 2021 Update            | 1.5           | 0x1500                   |
-| 19042        | 20H2              | Windows 10 October 2020 Update        | 1.5           | 0x1500                   |
-| 19042        | 20H2              | Windows Server 20H2           | 1.5           | 0x1500                   |
-| 19041        | 20H1/Vb           | Windows 10 May 2020 Update            | 1.5           | 0x1500                   |
-| 18363        | 19H2              | Windows 10 Nov 2019 Update            | 1.4           | 0x1400                   |
-| 18363        | 19H2              | Windows Server 1909           | 1.4           | 0x1400                   |
-| 18362        | 19H1              | Windows 10 May 2019 Update            | 1.4           | 0x1400                   |
+| 20348        | 21H1 (Iron)         | Windows Server 2022           | 1.7           | 0x1700                   |
+| 19045        | 22H2 (Nickel)              | Windows 10 22H2            | 1.5           | 0x1500                   |
+| 19044        | 21H2 (Cobalt)              | Windows 10 Nov 2021 Update            | 1.5           | 0x1500                   |
+| 19043        | 21H1 (Iron)              | Windows 10 May 2021 Update            | 1.5           | 0x1500                   |
+| 19042        | 20H2 (Maganese)              | Windows 10 October 2020 Update        | 1.5           | 0x1500                   |
+| 19042        | 20H2 (Maganese)              | Windows Server 20H2           | 1.5           | 0x1500                   |
+| 19041        | 20H1 (Vibranium)           | Windows 10 May 2020 Update            | 1.5           | 0x1500                   |
+| 18363        | 19H2 (Vanadium)              | Windows 10 Nov 2019 Update            | 1.4           | 0x1400                   |
+| 18363        | 19H2 (Vanadium)              | Windows Server 1909           | 1.4           | 0x1400                   |
+| 18362        | 19H1 (Titanium)              | Windows 10 May 2019 Update            | 1.4           | 0x1400                   |
 | 17763        | Redstone 5               | Windows 10 October 2018 Update        | 1.3           | 0x1380                   |
 | 17763        | Redstone 5               | Windows Server 2019           | 1.3           | 0x1380                   |
 | 17134        | Redstone 4               | Windows 10 April 2018 Update          | 1.3           | 0x1300                   |
