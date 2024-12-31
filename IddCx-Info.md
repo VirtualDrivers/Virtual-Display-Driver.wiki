@@ -52,3 +52,4 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 - Special thanks to [lorihollasch](https://github.com/lorihollasch), [mhopkins-msft](https://github.com/mhopkins-msft), [pjames78](https://github.com/pjames78)
 - https://en.wikipedia.org/wiki/Windows_11_version_history
 - https://en.wikipedia.org/wiki/Windows_10_version_history
+- https://en.wikipedia.org/wiki/List_of_Microsoft_codenames
