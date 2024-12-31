@@ -5,9 +5,10 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 ### IddCx Version Info for Windows Releases
 | Build Number | Release Code Name | Release Name         | IddCx Version | IddCxGetVersion Returned |
 |--------------|-------------------|-----------------------|---------------|--------------------------|
-| 22631        | n/a               | Windows 11 23H2       | 1.10 (HDR)          | 0x1A00                   |
-| 22621        | SV2               | Windows 11 22H2       | 1.9           | 0x1900                   |
-| 22000        | SV1               | Windows 11 21H2       | 1.8           | 0x1800                   |
+| 26100        | Hudson Valley               | Windows 11 24H2       | 1.10 (HDR)          | 0x1A80                   |
+| 22631        | Sun Valley 3               | Windows 11 23H2       | 1.10 (HDR)          | 0x1A00                   |
+| 22621        | Sun Valley 2               | Windows 11 22H2       | 1.9           | 0x1900                   |
+| 22000        | Sun Valley 1               | Windows 11 21H2       | 1.8           | 0x1800                   |
 | 20348        | 21H1/Iron         | Windows Server 2022           | 1.7           | 0x1700                   |
 | 19045        | 22H2              | Windows 10 22H2            | 1.5           | 0x1500                   |
 | 19044        | 21H2              | Windows 10 Nov 2021 Update            | 1.5           | 0x1500                   |
