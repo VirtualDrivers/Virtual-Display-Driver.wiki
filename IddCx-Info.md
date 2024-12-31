@@ -19,12 +19,12 @@ The Virtual Display Driver supports both Windows 10 and 11. However, some featur
 | 18363        | 19H2              | Windows 10 Nov 2019 Update            | 1.4           | 0x1400                   |
 | 18363        | 19H2              | Windows Server 1909           | 1.4           | 0x1400                   |
 | 18362        | 19H1              | Windows 10 May 2019 Update            | 1.4           | 0x1400                   |
-| 17763        | RS5               | Windows 10 October 2018 Update        | 1.3           | 0x1380                   |
-| 17763        | RS5               | Windows Server 2019           | 1.3           | 0x1380                   |
-| 17134        | RS4               | Windows 10 April 2018 Update          | 1.3           | 0x1300                   |
-| 16299        | RS3               | Windows 10 Fall Creators Update       | 1.2           | 0x1200                   |
-| 15063        | RS2               | Windows 10 Creators Update            | 1.0           | N/A                      |
-| 14393        | RS1               | Windows 10 Anniversary Update         | 1.0           | N/A                      |
+| 17763        | Redstone 5               | Windows 10 October 2018 Update        | 1.3           | 0x1380                   |
+| 17763        | Redstone 5               | Windows Server 2019           | 1.3           | 0x1380                   |
+| 17134        | Redstone 4               | Windows 10 April 2018 Update          | 1.3           | 0x1300                   |
+| 16299        | Redstone 3               | Windows 10 Fall Creators Update       | 1.2           | 0x1200                   |
+| 15063        | Redstone 2               | Windows 10 Creators Update            | 1.0           | N/A                      |
+| 14393        | Redstone 1               | Windows 10 Anniversary Update         | 1.0           | N/A                      |
 
 ---
 
