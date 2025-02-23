@@ -19,7 +19,7 @@ The `Configure` submenu provides extensive configuration options:
 
 - **SDR 10bit**: Enables SDR with 10-bit colour depth.
 - **HDR+**: Activates HDR+ functionality for 12 bit colour.
-- **Custom EDID**: Allows the use of a custom EDID if you needed to emulate one.
+- **Custom EDID**: Allows the use of a custom EDID if you needed to emulate one. Filename needs to be renamed to user_edid.bin and placed into the installation directory (default "C:\VirtualDisplayDriver")
 - **Hardware Cursor**: Enables or disables the hardware cursor.
 - **Prevent Monitor Spoof**: Prevents manufacturer monitor spoofing (to download colour profiles in windows).
 - **EDID CEA Override**: Overrides the EDID’s CEA settings.
