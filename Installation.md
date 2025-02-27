@@ -15,15 +15,15 @@ This guide provides step-by-step instructions on how to install the Virtual Disp
 
 ---
 
-## Easy Installation (Installer Coming Soon)
+## Easy Installation 
 
-Soon, we will release an easy-to-use installer for the Virtual Display Driver. This installer will simplify the process by automatically installing the necessary drivers and dependencies for your Windows 10 or Windows 11 system.
+The installer is released!!!
 
 ---
 
 ### Step 1: Download the Installer
 
-Once the installer is released, you can download it directly from the [Releases](https://github.com/VirtualDisplay/Virtual-Display-Driver/releases) page.
+You can download it directly from the [Releases](https://github.com/VirtualDisplay/Virtual-Display-Driver/releases) page.
 
 ---
 
